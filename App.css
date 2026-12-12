@@ -1,0 +1,27 @@
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f4f1ff; }
+.app { max-width: 860px; margin: 0 auto; padding: 24px; height: 100vh;
+  box-sizing: border-box; display: flex; flex-direction: column; }
+h1 { color: #2d1f66; text-align: center; margin: 0 0 8px; }
+.top { text-align: center; margin-bottom: 8px; color: #2d1f66; }
+.top select { padding: 6px 10px; border-radius: 8px; border: 1px solid #cfc4f4; }
+.chat { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding: 12px; }
+.hint { text-align: center; color: #8a84a3; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.chips button { padding: 8px 12px; border-radius: 20px; border: 1px solid #cfc4f4;
+  background: white; color: #2d1f66; cursor: pointer; }
+.msg { max-width: 85%; padding: 12px 16px; border-radius: 16px; line-height: 1.5; }
+.msg p { margin: 0 0 6px; }
+.msg.user { align-self: flex-end; background: #5b3cc4; color: white; }
+.msg.bot { align-self: flex-start; background: white; border: 1px solid #ddd6f5; }
+.md h2 { font-size: 18px; color: #2d1f66; margin: 4px 0 8px; }
+.md h3 { font-size: 15px; color: #5b3cc4; margin: 12px 0 4px; }
+.md table { border-collapse: collapse; width: 100%; font-size: 14px; display: block; overflow-x: auto; }
+.md th, .md td { border: 1px solid #ddd6f5; padding: 6px 8px; text-align: left; vertical-align: top; }
+.md th { background: #f4f1ff; }
+.badge { display: inline-block; margin-top: 8px; font-size: 12px; background: #f4f1ff;
+  color: #5b3cc4; padding: 2px 8px; border-radius: 10px; }
+.msg small { display: block; margin-top: 6px; color: #6e6888; }
+.ask-box { display: flex; gap: 8px; }
+.ask-box input { flex: 1; padding: 14px; font-size: 16px; border: 1px solid #cfc4f4; border-radius: 12px; }
+.ask-box button { padding: 14px 24px; border: none; border-radius: 12px;
+  background: #ffc94d; font-weight: bold; cursor: pointer; }

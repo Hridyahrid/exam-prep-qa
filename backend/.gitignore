@@ -1,0 +1,5 @@
+venv/
+.env
+exam_db/
+__pycache__/
+extracted_questions.csv

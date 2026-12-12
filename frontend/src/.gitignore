@@ -1,0 +1,14 @@
+.env
+backend/.env
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+backend/exam_db/
+backend/extracted_questions.csv
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+Thumbs.db
+.vscode/
